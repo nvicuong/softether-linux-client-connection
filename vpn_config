@@ -1,0 +1,6 @@
+CLIENT_DIR="/home/bar/softether/vpnclient"
+NIC_NAME="nic1"
+VPN_SERVER_DOMAIN=""
+VPN_SERVER_PORT=""
+USERNAME=""
+HUB=""
